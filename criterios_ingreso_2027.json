@@ -1,0 +1,157 @@
+{
+  "version": "2027.1-INGRESO",
+  "fechaActualizacion": "2026-12-01",
+  "anioCorteConvocatoria": 2027,
+  "reglasGenerales": {
+    "antiguedadMinimaCategoria": 0,
+    "maxEquivalencias": 1,
+    "porcentajeMaxAutocitasGrupo3": 0.20
+  },
+  "equivalencias": {
+    "Ninguna": { "grupoEquivalente": 0, "articulosSustituidos": 0 },
+    "Grupo II (Capítulo SENSE C)": { "grupoEquivalente": 2, "articulosSustituidos": 1 },
+    "Grupo III (Capítulo SENSE B)": { "grupoEquivalente": 3, "articulosSustituidos": 1 },
+    "Grupo IV (Capítulo SENSE A o Patente Aprobada)": { "grupoEquivalente": 4, "articulosSustituidos": 1 },
+    "Grupo V (Libro Editado SENSE B)": { "grupoEquivalente": 5, "articulosSustituidos": 1 },
+    "Grupo VI (Patente Aprobada y en Uso)": { "grupoEquivalente": 6, "articulosSustituidos": 1 },
+    "Grupo VII (Libro Editado SENSE A)": { "grupoEquivalente": 7, "articulosSustituidos": 1 }
+  },
+  "categorias": {
+    "ICM A": {
+      "aniosLicenciatura": 0,
+      "gradoRequerido": "LICENCIATURA",
+      "permiteExcepcionMaestria": false,
+      "esDisyuntivoICMA": true,
+      "grupoMinimo": 1,
+      "citasMinimas": 0,
+      "sniiRequerido": "NINGUNO",
+      "tesisMinimas": 0,
+      "financiamientosMinimos": 0,
+      "sinNota": {
+        "req8_totales": 0,
+        "req9_primerAutorTotal": 0,
+        "req10_recientes3Anios": 1,
+        "req11_recientes5Anios": 0,
+        "req17_primerAutor3Anios": 0
+      }
+    },
+    "ICM B": {
+      "aniosLicenciatura": 2,
+      "gradoRequerido": "MAESTRIA_O_ESP",
+      "permiteExcepcionMaestria": false,
+      "esDisyuntivoICMA": false,
+      "grupoMinimo": 1,
+      "citasMinimas": 0,
+      "sniiRequerido": "NINGUNO",
+      "tesisMinimas": 0,
+      "financiamientosMinimos": 0,
+      "sinNota": {
+        "req8_totales": 0,
+        "req9_primerAutorTotal": 0,
+        "req10_recientes3Anios": 2,
+        "req11_recientes5Anios": 0,
+        "req17_primerAutor3Anios": 0
+      }
+    },
+    "ICM C": {
+      "aniosLicenciatura": 3,
+      "gradoRequerido": "DOCTORADO_O_SUBESP",
+      "permiteExcepcionMaestria": true,
+      "esDisyuntivoICMA": false,
+      "grupoMinimo": 3,
+      "citasMinimas": 0,
+      "sniiRequerido": "NINGUNO",
+      "tesisMinimas": 0,
+      "financiamientosMinimos": 0,
+      "sinNota": {
+        "req8_totales": 0,
+        "req9_primerAutorTotal": 0,
+        "req10_recientes3Anios": 2,
+        "req11_recientes5Anios": 0,
+        "req17_primerAutor3Anios": 0
+      },
+      "conNota1": {
+        "req8_totales": 8,
+        "req9_primerAutorTotal": 1,
+        "req10_recientes3Anios": 6,
+        "req11_recientes5Anios": 0,
+        "req17_primerAutor3Anios": 1
+      }
+    },
+    "ICM D": {
+      "aniosLicenciatura": 4,
+      "gradoRequerido": "DOCTORADO_O_SUBESP",
+      "permiteExcepcionMaestria": true,
+      "esDisyuntivoICMA": false,
+      "grupoMinimo": 3,
+      "citasMinimas": 0,
+      "sniiRequerido": "CUALQUIERA",
+      "tesisMinimas": 1,
+      "financiamientosMinimos": 1,
+      "sinNota": {
+        "req8_totales": 10,
+        "req9_primerAutorTotal": 1,
+        "req10_recientes3Anios": 3,
+        "req11_recientes5Anios": 0,
+        "req17_primerAutor3Anios": 0
+      },
+      "conNota1": {
+        "req8_totales": 18,
+        "req9_primerAutorTotal": 2,
+        "req10_recientes3Anios": 7,
+        "req11_recientes5Anios": 0,
+        "req17_primerAutor3Anios": 1
+      }
+    },
+    "ICM E": {
+      "aniosLicenciatura": 8,
+      "gradoRequerido": "DOCTORADO_O_SUBESP",
+      "permiteExcepcionMaestria": true,
+      "esDisyuntivoICMA": false,
+      "grupoMinimo": 3,
+      "citasMinimas": 150,
+      "sniiRequerido": "NIVEL_2_O_3",
+      "tesisMinimas": 3,
+      "financiamientosMinimos": 2,
+      "sinNota": {
+        "req8_totales": 20,
+        "req9_primerAutorTotal": 5,
+        "req10_recientes3Anios": 0,
+        "req11_recientes5Anios": 6,
+        "req17_primerAutor3Anios": 0
+      },
+      "conNota1": {
+        "req8_totales": 28,
+        "req9_primerAutorTotal": 6,
+        "req10_recientes3Anios": 0,
+        "req11_recientes5Anios": 10,
+        "req17_primerAutor3Anios": 1
+      }
+    },
+    "ICM F": {
+      "aniosLicenciatura": 10,
+      "gradoRequerido": "DOCTORADO_O_SUBESP",
+      "permiteExcepcionMaestria": true,
+      "esDisyuntivoICMA": false,
+      "grupoMinimo": 3,
+      "citasMinimas": 400,
+      "sniiRequerido": "NIVEL_2_O_3",
+      "tesisMinimas": 5,
+      "financiamientosMinimos": 4,
+      "sinNota": {
+        "req8_totales": 50,
+        "req9_primerAutorTotal": 15,
+        "req10_recientes3Anios": 0,
+        "req11_recientes5Anios": 10,
+        "req17_primerAutor3Anios": 0
+      },
+      "conNota1": {
+        "req8_totales": 58,
+        "req9_primerAutorTotal": 16,
+        "req10_recientes3Anios": 0,
+        "req11_recientes5Anios": 14,
+        "req17_primerAutor3Anios": 1
+      }
+    }
+  }
+}
