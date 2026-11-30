@@ -1,0 +1,63 @@
+{
+  "version": "2027.1-PERMANENCIA",
+  "fechaActualizacion": "2026-12-01",
+  "anioCorteConvocatoria": 2027,
+  "reglasGenerales": {
+    "maxEquivalencias": 1,
+    "porcentajeMaxAutocitasGrupo3": 0.20,
+    "antiguedadMinimaEstimuloAnios": 5
+  },
+  "equivalencias": {
+    "Ninguna": { "grupoEquivalente": 0, "articulosSustituidos": 0 },
+    "Grupo II (Capítulo SENSE C)": { "grupoEquivalente": 2, "articulosSustituidos": 1 },
+    "Grupo III (Capítulo SENSE B)": { "grupoEquivalente": 3, "articulosSustituidos": 1 },
+    "Grupo IV (Capítulo SENSE A o Patente Aprobada)": { "grupoEquivalente": 4, "articulosSustituidos": 1 },
+    "Grupo V (Libro Editado SENSE B)": { "grupoEquivalente": 5, "articulosSustituidos": 1 },
+    "Grupo VI (Patente Aprobada y en Uso)": { "grupoEquivalente": 6, "articulosSustituidos": 1 },
+    "Grupo VII (Libro Editado SENSE A)": { "grupoEquivalente": 7, "articulosSustituidos": 1 }
+  },
+  "categorias": {
+    "ICM A": {
+      "cicloEvaluacionAnios": 3,
+      "ventanaAniosRecientes": 3,
+      "grupoMinimo": 1,
+      "articulosRecientes": 1,
+      "sniiEquivalente": "CUALQUIERA"
+    },
+    "ICM B": {
+      "cicloEvaluacionAnios": 3,
+      "ventanaAniosRecientes": 3,
+      "grupoMinimo": 2,
+      "articulosRecientes": 2,
+      "sniiEquivalente": "CUALQUIERA"
+    },
+    "ICM C": {
+      "cicloEvaluacionAnios": 3,
+      "ventanaAniosRecientes": 3,
+      "grupoMinimo": 3,
+      "articulosRecientes": 2,
+      "sniiEquivalente": "NIVEL_1_2_O_3"
+    },
+    "ICM D": {
+      "cicloEvaluacionAnios": 5,
+      "ventanaAniosRecientes": 5,
+      "grupoMinimo": 3,
+      "articulosRecientes": 4,
+      "sniiEquivalente": "NIVEL_1_2_O_3"
+    },
+    "ICM E": {
+      "cicloEvaluacionAnios": 5,
+      "ventanaAniosRecientes": 5,
+      "grupoMinimo": 3,
+      "articulosRecientes": 5,
+      "sniiEquivalente": "NIVEL_2_O_3"
+    },
+    "ICM F": {
+      "cicloEvaluacionAnios": 5,
+      "ventanaAniosRecientes": 5,
+      "grupoMinimo": 3,
+      "articulosRecientes": 6,
+      "sniiEquivalente": "NIVEL_2_O_3"
+    }
+  }
+}
