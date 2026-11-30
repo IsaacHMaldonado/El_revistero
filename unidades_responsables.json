@@ -1,0 +1,95 @@
+{
+  "version": "2027.1-UR",
+  "unidades": {
+    "CENTRO NACIONAL DE LA TRANSFUSION SANGUINEA": {
+      "urSiglas": "CNTS",
+      "nombreDirect": "DRA. DYLAN LUCÍA DÍAZ CHIGUER",
+      "cargoDirect": "DIRECTORA TÉCNICA Y DE INVESTIGACIÓN"
+    },
+    "COMISION NACIONAL DE SALUD MENTAL Y ADICCIONES": {
+      "urSiglas": "CONASAMA",
+      "nombreDirect": "MTRA. CHINTYA BARRERA RUFINO",
+      "cargoDirect": "DIRECTORA DE DESARROLLO DE MODELOS DE ATENCIÓN EN SALUD MENTAL"
+    },
+    "HOSPITAL GENERAL DE MEXICO": {
+      "urSiglas": "HGMEL",
+      "nombreDirect": "DR. GUSTAVO ACOSTA ALTAMIRANO",
+      "cargoDirect": "DIRECTOR DE INVESTIGACIÓN"
+    },
+    "HOSPITAL GENERAL MANUEL GEA GONZALEZ": {
+      "urSiglas": "HGMGG",
+      "nombreDirect": "DRA. LORENA HERNÁNDEZ DELGADO",
+      "cargoDirect": "DIRECTORA DE INVESTIGACIÓN Y ENSEÑANZA"
+    },
+    "HOSPITAL INFANTIL DE MEXICO FEDERICO GOMEZ": {
+      "urSiglas": "HIMFG",
+      "nombreDirect": "DR. HORACIO MÁRQUEZ GONZÁLEZ",
+      "cargoDirect": "DIRECTORA DE INVESTIGACIÓN"
+    },
+    "HOSPITAL JUAREZ DE MEXICO": {
+      "urSiglas": "HJM",
+      "nombreDirect": "DRA. CAROL VIVIAN MONCAYO COELLO",
+      "cargoDirect": "DIRECTORA DE INVESTIGACIÓN Y ENSEÑANZA"
+    },
+    "INSTITUTO NACIONAL DE CANCEROLOGIA": {
+      "urSiglas": "INCan",
+      "nombreDirect": "DRA. CLAUDIA MARÍA GARCÍA CUELLAR",
+      "cargoDirect": "DIRECTORA DE INVESTIGACIÓN"
+    },
+    "INSTITUTO NACIONAL DE CARDIOLOGIA IGNACIO CHAVEZ": {
+      "urSiglas": "INCICH",
+      "nombreDirect": "DR. GILBERTO VARGAS ALARCÓN",
+      "cargoDirect": "DIRECTOR DE INVESTIGACIÓN"
+    },
+    "INSTITUTO NACIONAL DE CIENCIAS MEDICAS Y NUTRICION SALVADOR ZUBIRAN": {
+      "urSiglas": "INCMNSZ",
+      "nombreDirect": "DR. CARLOS ALBERTO AGUILAR SALINAS",
+      "cargoDirect": "DIRECTOR DE INVESTIGACIÓN"
+    },
+    "INSTITUTO NACIONAL DE ENFERMEDADES RESPIRATORIAS ISMAEL COSIO VILLEGAS": {
+      "urSiglas": "INERICV",
+      "nombreDirect": "DRA. MARTHA TORRES ROJAS",
+      "cargoDirect": "DIRECTORA DE INVESTIGACIÓN"
+    },
+    "INSTITUTO NACIONAL DE GERIATRIA": {
+      "urSiglas": "INGER",
+      "nombreDirect": "DR. RAÚL HERNÁN MEDINA CAMPOS",
+      "cargoDirect": "DIRECTOR DE INVESTIGACIÓN"
+    },
+    "INSTITUTO NACIONAL DE MEDICINA GENOMICA": {
+      "urSiglas": "INMEGEN",
+      "nombreDirect": "DR. EMILIO JOAQUÍN CÓRDOVA ALARCÓN",
+      "cargoDirect": "DIRECTOR DE INVESTIGACIÓN"
+    },
+    "INSTITUTO NACIONAL DE NEUROLOGIA Y NEUROCIRUGIA MANUEL VELASCO SUAREZ": {
+      "urSiglas": "INNNMVS",
+      "nombreDirect": "DR. BENJAMIN PINEDA OLVERA",
+      "cargoDirect": "DIRECTOR DE INVESTIGACIÓN"
+    },
+    "INSTITUTO NACIONAL DE PEDIATRIA": {
+      "urSiglas": "INP",
+      "nombreDirect": "DRA. SARA ELVA ESPINOSA PADILLA",
+      "cargoDirect": "DIRECTORA DE INVESTIGACIÓN"
+    },
+    "INSTITUTO NACIONAL DE PERINATOLOGIA ISIDRO ESPINOSA DE LOS REYES": {
+      "urSiglas": "INPer",
+      "nombreDirect": "DRA. CLAUDIA VERÓNICA ZAGA CLAVELLINA",
+      "cargoDirect": "DIRECTORA DE INVESTIGACIÓN"
+    },
+    "INSTITUTO NACIONAL DE PSIQUIATRIA RAMON DE LA FUENTE MUNIZ": {
+      "urSiglas": "INPRFM",
+      "nombreDirect": "DR. RICARDO ARTURO SARACCO ALVAREZ",
+      "cargoDirect": "DIRECTOR DE INVESTIGACIÓN EN NEUROCIENCIAS"
+    },
+    "INSTITUTO NACIONAL DE REHABILITACION": {
+      "urSiglas": "INRLGII",
+      "nombreDirect": "DR. OSCAR ARIAS CARRIÓN",
+      "cargoDirect": "DIRECTOR DE INVESTIGACIÓN"
+    },
+    "INSTITUTO NACIONAL DE SALUD PUBLICA": {
+      "urSiglas": "INSP",
+      "nombreDirect": "DR. TONATIUH BARRIENTOS GUTIÉRREZ",
+      "cargoDirect": "DIRECTOR DEL CENTRO DE INVESTIGACIÓN EN SALUD POBLACIONAL"
+    }
+  }
+}
