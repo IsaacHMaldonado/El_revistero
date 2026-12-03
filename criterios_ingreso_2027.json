@@ -54,24 +54,31 @@
       }
     },
     "ICM C": {
+      "categoriaOrigen": "ICM B",
       "aniosLicenciatura": 3,
       "gradoRequerido": "DOCTORADO_O_SUBESP",
+      "descripcionGrado": "Doctorado / Esp.+Subesp.",
       "permiteExcepcionMaestria": true,
       "esDisyuntivoICMA": false,
       "grupoMinimo": 3,
+      "articulosTotales": 2,
+      "articulosRecientes": 2,
+      "ventanaAniosRecientes": 3,
+      "primerAutorCorresponsal": 0,
       "citasMinimas": 0,
       "sniiRequerido": "NINGUNO",
+      "descripcionSnii": "No obligatorio",
       "tesisMinimas": 0,
       "financiamientosMinimos": 0,
       "sinNota": {
-        "req8_totales": 0,
+        "req8_totales": 2,
         "req9_primerAutorTotal": 0,
         "req10_recientes3Anios": 2,
         "req11_recientes5Anios": 0,
         "req17_primerAutor3Anios": 0
       },
       "conNota1": {
-        "req8_totales": 8,
+        "req8_totales": 10,
         "req9_primerAutorTotal": 1,
         "req10_recientes3Anios": 6,
         "req11_recientes5Anios": 0,
@@ -79,13 +86,20 @@
       }
     },
     "ICM D": {
+      "categoriaOrigen": "ICM C",
       "aniosLicenciatura": 4,
       "gradoRequerido": "DOCTORADO_O_SUBESP",
+      "descripcionGrado": "Doctorado / Esp.+Subesp.",
       "permiteExcepcionMaestria": true,
       "esDisyuntivoICMA": false,
       "grupoMinimo": 3,
+      "articulosTotales": 10,
+      "articulosRecientes": 3,
+      "ventanaAniosRecientes": 3,
+      "primerAutorCorresponsal": 1,
       "citasMinimas": 0,
       "sniiRequerido": "CUALQUIERA",
+      "descripcionSnii": "SNII Vigente (C, 1, 2, 3 o E)",
       "tesisMinimas": 1,
       "financiamientosMinimos": 1,
       "sinNota": {
@@ -104,13 +118,20 @@
       }
     },
     "ICM E": {
+      "categoriaOrigen": "ICM D",
       "aniosLicenciatura": 8,
       "gradoRequerido": "DOCTORADO_O_SUBESP",
+      "descripcionGrado": "Doctorado / Esp.+Subesp.",
       "permiteExcepcionMaestria": true,
       "esDisyuntivoICMA": false,
       "grupoMinimo": 3,
+      "articulosTotales": 20,
+      "articulosRecientes": 6,
+      "ventanaAniosRecientes": 5,
+      "primerAutorCorresponsal": 5,
       "citasMinimas": 150,
-      "sniiRequerido": "NIVEL_2_O_3",
+      "sniiRequerido": "NIVEL_2_O_SUPERIOR",
+      "descripcionSnii": "SNII Nivel 2, 3 o Emérito",
       "tesisMinimas": 3,
       "financiamientosMinimos": 2,
       "sinNota": {
@@ -129,13 +150,20 @@
       }
     },
     "ICM F": {
+      "categoriaOrigen": "ICM E",
       "aniosLicenciatura": 10,
       "gradoRequerido": "DOCTORADO_O_SUBESP",
+      "descripcionGrado": "Doctorado / Esp.+Subesp.",
       "permiteExcepcionMaestria": true,
       "esDisyuntivoICMA": false,
       "grupoMinimo": 3,
+      "articulosTotales": 50,
+      "articulosRecientes": 10,
+      "ventanaAniosRecientes": 5,
+      "primerAutorCorresponsal": 15,
       "citasMinimas": 400,
-      "sniiRequerido": "NIVEL_2_O_3",
+      "sniiRequerido": "NIVEL_2_O_SUPERIOR",
+      "descripcionSnii": "SNII Nivel 2, 3 o Emérito",
       "tesisMinimas": 5,
       "financiamientosMinimos": 4,
       "sinNota": {
@@ -152,6 +180,7 @@
         "req11_recientes5Anios": 14,
         "req17_primerAutor3Anios": 1
       }
+    }
     }
   }
 }
