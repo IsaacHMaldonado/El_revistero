@@ -1,5 +1,5 @@
 {
-  "version": "2027.3-PROMOCION",
+  "version": "2027.4-PROMOCION",
   "anioCorteConvocatoria": 2027,
   "reglasGenerales": {
     "antiguedadMinimaCategoria": 2,
@@ -72,7 +72,7 @@
     },
     "ICM D": {
       "categoriaOrigen": "ICM C",
-      "aniosLicenciatura": 5,
+      "aniosLicenciatura": 4,
       "gradoRequerido": "DOCTORADO_O_SUBESP",
       "descripcionGrado": "Doctorado / Esp.+Subesp.",
       "permiteExcepcionMaestria": true,
@@ -147,7 +147,7 @@
       "sniiRequerido": "NIVEL_2_O_SUPERIOR",
       "descripcionSnii": "SNII Nivel 2, 3 o Emérito",
       "tesisMinimas": 5,
-      "financiamientosMinimos": 3,
+      "financiamientosMinimos": 4,
       "sinNota": {
         "req8_totales": 50,
         "req9_primerAutorTotal": 15,
